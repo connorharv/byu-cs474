@@ -17,3 +17,6 @@ data/
 /bird-species-classification.zip
 /asap-sas.zip
 /Powergrading-1.0-Corpus.zip
+/ASAG_Project/base_model.pth
+/ASAG_Project/large_model.pth
+/video/rl-video-episode-0.mp4
