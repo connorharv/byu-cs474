@@ -20,3 +20,4 @@ data/
 /ASAG_Project/base_model.pth
 /ASAG_Project/large_model.pth
 /video/rl-video-episode-0.mp4
+*.pth

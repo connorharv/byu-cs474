@@ -8,9 +8,9 @@
 | --- | --- | --- |
 | total | 4,634,241 | 0|-
 
-![img.png](img.png)
-![img_1.png](img_1.png)
-![img_2.png](img_2.png)
+![img.png](images/img.png)
+![img_1.png](images/img_1.png)
+![img_2.png](images/img_2.png)
 
 # Bert + Encoder Model
 | layer type     | trainable | frozen      |
@@ -21,9 +21,9 @@
  | --- | --- | --- |
  | total | 2,042,369 | 0 |
 
-![img_3.png](img_3.png)
-![img_4.png](img_4.png)
-![img_5.png](img_5.png)
+![img_3.png](images/img_3.png)
+![img_4.png](images/img_4.png)
+![img_5.png](images/img_5.png)
 
 # 5 Layer Unfrozen BERT + Encoder Model
 | layer type     | trainable | frozen      |
@@ -34,9 +34,9 @@
  | --- | --- | --- |
  | total | 7,358,465 | 103,575,552 |
 
-![img_6.png](img_6.png)
-![img_7.png](img_7.png)
-![img_8.png](img_8.png)
+![img_6.png](images/img_6.png)
+![img_7.png](images/img_7.png)
+![img_8.png](images/img_8.png)
 
 # 1 Layer Unfrozen BERT + Bi-LSTM + Encoder Model
 | layer type     | trainable | frozen      |
@@ -49,6 +49,6 @@
  | --- | --- | --- |
  | total | 7,362,561 | 108,890,112 |
 
-![img_9.png](img_9.png)
-![img_10.png](img_10.png)
-![img_11.png](img_11.png)
+![img_9.png](images/img_9.png)
+![img_10.png](images/img_10.png)
+![img_11.png](images/img_11.png)
